@@ -1,0 +1,16 @@
+torch>=2.0
+torchvision
+timm
+tensorflow-macos>=2.15
+tensorflow-metal>=1.1
+scikit-learn
+Pillow
+numpy
+pandas
+matplotlib
+seaborn
+boto3
+tqdm
+kaggle
+jupyter
+ipykernel
